@@ -1,0 +1,25 @@
+2025-11-01 08:00:00 | PromoBot_1 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/9838
+2025-11-01 08:01:17 | PromoBot_2 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/3883
+2025-11-01 08:02:34 | PromoBot_3 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/7243
+2025-11-01 08:03:51 | PromoBot_4 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/8394
+2025-11-01 08:04:08 | PromoBot_5 | SALE SALE SALE sập sàn duy nhất khung giờ vàng 12h-14h, số lượng có hạn truy cập ngay!
+2025-11-01 08:05:25 | PromoBot_1 | SALE SALE SALE sập sàn duy nhất khung giờ vàng 12h-14h, số lượng có hạn truy cập ngay!
+2025-11-01 08:06:42 | PromoBot_2 | FLASH DEAL KHUYEN MAI 70% cho don hang dau tien, nhap ma KM4310 truoc 23:59!
+2025-11-01 08:07:59 | PromoBot_3 | SALE SALE SALE sập sàn duy nhất khung giờ vàng 12h-14h, số lượng có hạn truy cập ngay!
+2025-11-01 08:08:16 | PromoBot_4 | [QC] Chuong trinh KM dac biet danh rieng cho khach hang VIP ma so #7913 ngay hom nay!
+2025-11-01 08:09:33 | PromoBot_5 | Chuc mung thue bao 0991068785 da trung thuong phieu mua hang tri gia 5.000.000 VND.
+2025-11-01 08:10:50 | PromoBot_1 | FLASH DEAL KHUYEN MAI 70% cho don hang dau tien, nhap ma KM8550 truoc 23:59!
+2025-11-01 08:11:07 | PromoBot_2 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:12:24 | PromoBot_3 | Chuc mung thue bao 0953142632 da trung thuong phieu mua hang tri gia 5.000.000 VND.
+2025-11-01 08:13:41 | PromoBot_4 | FLASH DEAL KHUYEN MAI 50% cho don hang dau tien, nhap ma KM8068 truoc 23:59!
+2025-11-01 08:14:58 | PromoBot_5 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/7222
+2025-11-01 08:15:15 | PromoBot_1 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:16:32 | PromoBot_2 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:17:49 | PromoBot_3 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:18:06 | PromoBot_4 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:19:23 | PromoBot_5 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/9066
+2025-11-01 08:20:40 | PromoBot_1 | FLASH DEAL KHUYEN MAI 30% cho don hang dau tien, nhap ma KM3489 truoc 23:59!
+2025-11-01 08:21:57 | PromoBot_2 | HOT HOT! NHAN NGAY VOUCHER GIAM GIA 50 PHAN TRAM khi dang ky tai link https://promo.example/7644
+2025-11-01 08:22:14 | PromoBot_3 | [THONG BAO] KHUYEN MAI cuc soc cuoi tuan! Mua 1 tang 1 toan bo san pham tai cua hang.
+2025-11-01 08:23:31 | PromoBot_4 | Chuc mung thue bao 0994056401 da trung thuong phieu mua hang tri gia 5.000.000 VND.
+2025-11-01 08:24:48 | PromoBot_5 | Chuc mung thue bao 0922152525 da trung thuong phieu mua hang tri gia 5.000.000 VND.

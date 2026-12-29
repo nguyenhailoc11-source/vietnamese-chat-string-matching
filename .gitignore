@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated runtime benchmark PNGs (committed summary SVGs live in assets/)
+benchmark_charts/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
