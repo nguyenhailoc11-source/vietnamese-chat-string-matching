@@ -1,6 +1,7 @@
 # Performance Benchmark of String Matching Algorithms for Message Search
 
 [![Python QA](https://github.com/nguyenhailoc11-source/vietnamese-chat-string-matching/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyenhailoc11-source/vietnamese-chat-string-matching/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nguyenhailoc11-source/vietnamese-chat-string-matching/blob/main/notebooks/String_Matching_Benchmark_Demo.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Algorithms](https://img.shields.io/badge/Domain-Design%20%26%20Analysis%20of%20Algorithms-0F172A)
 ![Unicode](https://img.shields.io/badge/Datasets-Vietnamese%20%2B%20Emoji%20%2B%20Spam%20(20K%20lines)-16A34A)

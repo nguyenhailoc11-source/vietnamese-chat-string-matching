@@ -1,13 +1,17 @@
-name: Python QA & Benchmark Verification
+name: Python QA, Live Benchmark & Notebook Execution
 
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  test:
+  test-and-execute:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,10 +25,24 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements.txt pandas nbconvert ipykernel
 
       - name: Run unit & parity tests
-        run: pytest -v
+        run: python -m pytest -v
 
-      - name: Verify CLI single-file search
-        run: python test_code.py --file data_daily/354.txt --keyword "họp nhóm" --algo Boyer_Moore
+      - name: Execute full 15-scenario benchmark, PNG charts & interactive notebook
+        run: |
+          mkdir -p results benchmark_charts
+          python benchmark.py --out-dir benchmark_charts | tee results/benchmark_output.txt
+          jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
+
+      - name: Commit executed outputs & benchmark PNGs back to main
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "Nguyen Hai Loc"
+          git config user.email "nguyenhailoc11@gmail.com"
+          git add notebooks/*.ipynb results/benchmark_output.txt benchmark_charts/*.png
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(outputs): record live benchmark logs, Matplotlib PNG charts, and executed notebook"
+            git push
+          fi
